@@ -312,7 +312,9 @@
     })();
   </script>
 
-  <!-- Game overlay (iframe src is set on first open so the game never loads for regular visitors) -->
+  <!-- GAME DISABLED: game.html is not published (see _config.yml).
+       To restore, remove it from _config.yml and uncomment this block.
+       The iframe src is set on first open so the game never loads for regular visitors.
   <div id="game-overlay" style="display:none; position:fixed; inset:0; z-index:9999; background:#07080f;">
     <iframe id="game-frame" style="width:100%; height:100%; border:none;"></iframe>
   </div>
@@ -332,6 +334,7 @@
       document.getElementById('game-frame').removeAttribute('src');
     }
   </script>
+  -->
 
   <script src="contact-modal.js?v=79"></script>
 </body>

@@ -1,0 +1,15 @@
+# GitHub Pages build settings.
+# Files listed here stay in the repo but are not published to the website.
+# This only applies on GitHub Pages. If the site moves to another host,
+# set up the equivalent there or these pages will be public again.
+#
+# To bring Bengals back: delete its five lines.
+# To bring the game back: delete game.html, and uncomment the game overlay
+# block near the bottom of index.html.
+exclude:
+  - game.html
+  - bengals.html
+  - data/bengals.json
+  - images/bengals/
+  - images/bengals_preview/
+  - images/bengals_thumbs/

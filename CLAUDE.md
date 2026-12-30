@@ -15,6 +15,7 @@ Photography portfolio for Colin Peterman. Static site hosted on GitHub Pages at 
   gallery.js (row-based lazy loader used by sports + licensing)
 - Pages place `<div data-site-nav></div>` / `<div data-site-footer></div>` placeholders
 - Sports gallery is intentionally view-only (no lightbox); licensing has the lightbox + inquiry cart
+- game.html and the Bengals gallery are kept in the repo but not published (excluded in _config.yml)
 - When editing style.css, bump the `?v=NN` cache-buster on every page's stylesheet link
 
 ## Adding photos workflow

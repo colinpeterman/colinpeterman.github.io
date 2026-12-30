@@ -21,7 +21,7 @@ Personal photography portfolio for Colin Peterman. Hosted on GitHub Pages at [co
 ├── sports.html             ← Sports gallery (view-only, no lightbox)
 ├── licensing.html          ← Password-gated licensing gallery with inquiry cart
 ├── pay.html                ← Stripe payment link page (noindex)
-├── game.html               ← "Phantom Fly" easter egg (opens from home logo)
+├── game.html               ← "Phantom Fly" easter egg (kept in repo, not published: see _config.yml)
 ├── contact.html            ← Redirects to index (modal handles contact)
 ├── 404.html                ← Custom 404 page
 ├── style.css               ← All global styles
