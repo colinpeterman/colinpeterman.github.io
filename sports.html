@@ -11,19 +11,20 @@
     gtag('js', new Date());
     gtag('config', 'G-H2D46TFCS3');
   </script>
-  <title>Sports Photography | Phantom Photos</title>
-  <meta name="description" content="Sports photography by Colin Peterman — NFL, MLS, college sports and more." />
+  <title>Cincinnati Sports Photographer | Colin Peterman</title>
+  <meta name="description" content="Cincinnati sports photographer Colin Peterman of Phantom Photos. NFL, MLS and college sports photography, from game action to fans and celebrations." />
+  <meta name="robots" content="max-image-preview:large" />
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/favicon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
-  <meta property="og:title" content="Sports Photography | Phantom Photos" />
-  <meta property="og:description" content="Sports photography by Colin Peterman — NFL, MLS, college sports and more." />
+  <meta property="og:title" content="Cincinnati Sports Photographer | Colin Peterman" />
+  <meta property="og:description" content="Cincinnati sports photographer Colin Peterman of Phantom Photos. NFL, MLS and college sports photography, from game action to fans and celebrations." />
   <meta property="og:image" content="https://www.colinpeterman.com/images/og-image.jpg" />
   <meta property="og:url" content="https://www.colinpeterman.com/sports.html" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sports Photography | Phantom Photos" />
-  <meta name="twitter:description" content="Sports photography by Colin Peterman — NFL, MLS, college sports and more." />
+  <meta name="twitter:title" content="Cincinnati Sports Photographer | Colin Peterman" />
+  <meta name="twitter:description" content="Cincinnati sports photographer Colin Peterman of Phantom Photos. NFL, MLS and college sports photography, from game action to fans and celebrations." />
   <meta name="twitter:image" content="https://www.colinpeterman.com/images/og-image.jpg" />
   <link rel="canonical" href="https://www.colinpeterman.com/sports.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -94,7 +95,7 @@
         }
 
         const img = document.createElement('img');
-        img.alt = `Sports photo ${i + 1}`;
+        img.alt = photo.alt || `Sports photo ${i + 1}`;
         img.className = 'lazy';
         img.dataset.src = `images/sports_thumbs/${filename}`;
 

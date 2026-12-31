@@ -16,6 +16,8 @@ Photography portfolio for Colin Peterman. Static site hosted on GitHub Pages at 
 - Pages place `<div data-site-nav></div>` / `<div data-site-footer></div>` placeholders
 - Sports gallery is intentionally view-only (no lightbox); licensing has the lightbox + inquiry cart
 - game.html and the Bengals gallery are kept in the repo but not published (excluded in _config.yml)
+- SEO: photo descriptions live in the `alt` field of data/main.json and data/sports.json (hand-written, kept by
+  generate-photos.py, which also writes sitemap.xml and the images/main_640 + main_1080 copies for the home photo wall)
 - When editing style.css, bump the `?v=NN` cache-buster on every page's stylesheet link
 
 ## Adding photos workflow

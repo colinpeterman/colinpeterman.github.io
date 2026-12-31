@@ -18,6 +18,8 @@ Requires Pillow: pip install Pillow
 
 import os
 import json
+from urllib.parse import quote
+from xml.sax.saxutils import escape
 
 try:
     from PIL import Image
@@ -33,6 +35,9 @@ THUMB_MAX = 800
 THUMB_QUALITY = 72
 PREVIEW_MAX = 1600
 PREVIEW_QUALITY = 80
+# Home page photo wall: smaller copies the browser picks by screen size (srcset)
+WALL_SIZES = {'images/main_640': 640, 'images/main_1080': 1080}
+WALL_QUALITY = 80
 
 def convert_to_webp(filepath):
     """Convert image to WebP alongside the original. Returns the new filename."""
@@ -102,6 +107,21 @@ def generate_previews(source_folder, entries):
         except Exception as e:
             print(f'    ⚠️  Could not preview {filename}: {e}')
 
+def generate_wall_sizes(source_folder, entries):
+    """Create the smaller copies used by the home page photo wall."""
+    if not HAS_PILLOW:
+        return
+    for folder, width in WALL_SIZES.items():
+        os.makedirs(folder, exist_ok=True)
+        for entry in entries:
+            dst = os.path.join(folder, entry['file'])
+            if os.path.exists(dst):
+                continue
+            with Image.open(os.path.join(source_folder, entry['file'])) as im:
+                w = min(width, im.width)
+                im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+                im.save(dst, 'WEBP', quality=WALL_QUALITY, method=6)
+
 def get_dimensions(filepath):
     if not HAS_PILLOW:
         return None, None
@@ -133,14 +153,18 @@ def scan_folder(folder_path, existing_json_path=None):
         disk_files.add(f)
 
     # Load existing order if JSON already exists
+    existing = []
     existing_order = []
     if existing_json_path and os.path.exists(existing_json_path):
         try:
             with open(existing_json_path) as fp:
-                data = json.load(fp)
-            existing_order = [e['file'] if isinstance(e, dict) else e for e in data]
+                existing = json.load(fp)
+            existing_order = [e['file'] if isinstance(e, dict) else e for e in existing]
         except Exception:
             pass
+
+    # Image descriptions (alt text) are written by hand in the JSON — keep them
+    alts = {e['file']: e['alt'] for e in existing if isinstance(e, dict) and e.get('alt')}
 
     # Keep existing files in their current order
     result = []
@@ -153,6 +177,8 @@ def scan_folder(folder_path, existing_json_path=None):
             if w and h:
                 entry['w'] = w
                 entry['h'] = h
+            if filename in alts:
+                entry['alt'] = alts[filename]
             result.append(entry)
             seen.add(filename)
 
@@ -174,6 +200,26 @@ def write_json(output_path, entries):
         json.dump(entries, fp, indent=2)
     print(f'  Written {len(entries)} file(s) → {output_path}')
 
+def write_sitemap(main, sports):
+    """Write sitemap.xml, listing gallery images so Google Images can find them."""
+    base = 'https://www.colinpeterman.com/'
+    pages = [
+        ('', ['images/main/' + e['file'] for e in main]),
+        ('sports.html', ['images/sports_thumbs/' + e['file'] for e in sports]),
+        ('licensing.html', []),
+    ]
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
+           '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
+    for page, images in pages:
+        out += ['  <url>', f'    <loc>{base}{page}</loc>']
+        out += [f'    <image:image><image:loc>{base}{escape(quote(i))}</image:loc></image:image>' for i in images]
+        out.append('  </url>')
+    out.append('</urlset>')
+    with open('sitemap.xml', 'w') as fp:
+        fp.write('\n'.join(out) + '\n')
+    print('  Written sitemap.xml')
+
 if __name__ == '__main__':
     print('\n📷 Phantom Photos — Photo Manifest Generator\n')
 
@@ -192,5 +238,8 @@ if __name__ == '__main__':
 
     main = scan_folder('images/main', 'data/main.json')
     write_json('data/main.json', main)
+    generate_wall_sizes('images/main', main)
+
+    write_sitemap(main, sports)
 
     print('\n✅ Done! Refresh your browser to see the updated galleries.\n')

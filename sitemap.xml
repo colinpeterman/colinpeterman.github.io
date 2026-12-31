@@ -1,18 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.colinpeterman.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/CMP01984-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/CMP02038-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/CMP02077.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0073-HDR-Pano.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0130-HDR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0136-HDR-Pano.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0155-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0188-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0458-Pano.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0629-HDR-Pano.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0726-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DJI_0796-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC00372.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC00429-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC00703.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC01544-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC02440.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC03579.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC05389.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC06920.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC07076-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC07391-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC07558.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC08268.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC08553.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC09107.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/DSC09445-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/Final-Tall.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/final.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/rainbow.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/main/thirdfinal.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.colinpeterman.com/sports.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP00006.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP02078.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP02331.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP03043-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP04273.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP04522.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP04730.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP05162.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06607-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06618-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06626-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06655-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06834-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06848-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06862-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06866-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP06890-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP08555.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP08600.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP08606.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP08621.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP08767.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09026.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09521-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09592.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09620.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09676.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09839.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09881.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09909-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/CMP09986.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC00016-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC00028-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC00499-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC00981-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02453.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02460.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02466.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02479.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02572.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02579.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02812.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02974.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC02981.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03014.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03034.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03115.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03141.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03199.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03324-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03334.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03530-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03586.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03707.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03758.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03776.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03778.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03834.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC03912.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC04494.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC04811-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC04887-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC06637-Enhanced-NR.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.colinpeterman.com/images/sports_thumbs/DSC06734.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.colinpeterman.com/licensing.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
 </urlset>

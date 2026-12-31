@@ -13,3 +13,7 @@ exclude:
   - images/bengals/
   - images/bengals_preview/
   - images/bengals_thumbs/
+  # Internal files, not web pages
+  - CLAUDE.md
+  - Readme.md
+  - generate-photos.py
